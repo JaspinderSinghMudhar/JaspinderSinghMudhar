@@ -55,8 +55,6 @@ I'm a **full-stack developer and designer from India** who enjoys taking a websi
 
 ## Featured Projects
 
-## Featured Projects
-
 <table width="100%">
   <thead>
     <tr>
