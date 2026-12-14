@@ -55,6 +55,8 @@ I'm a **full-stack developer and designer from India** who enjoys taking a websi
 
 ## Featured Projects
 
+## Featured Projects
+
 <table width="100%">
   <thead>
     <tr>
@@ -80,9 +82,9 @@ I'm a **full-stack developer and designer from India** who enjoys taking a websi
       <td><img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square" alt="JS" /></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/JaspinderSinghMudhar/Single-Page-Portfolio"><b>Single-Page-Portfolio</b></a></td>
-      <td>A clean single-page portfolio layout</td>
-      <td><img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square" alt="CSS" /></td>
+      <td><a href="https://github.com/JaspinderSinghMudhar/Portfolio-using-MERN"><b>Portfolio-using-MERN</b></a></td>
+      <td>My portfolio rebuilt from WordPress as a full-stack MERN app with animated React Bits components</td>
+      <td><img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square" alt="Node" /> <img src="https://img.shields.io/badge/-Express-000000?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square" alt="MongoDB" /></td>
     </tr>
   </tbody>
 </table>
